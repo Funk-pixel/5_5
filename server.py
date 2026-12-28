@@ -13,3 +13,4 @@ with ThreadingHTTPServer(("127.0.0.1", 0), SimpleHTTPRequestHandler) as server:
         server.serve_forever()
     except KeyboardInterrupt:
         pass
+
