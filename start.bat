@@ -12,4 +12,3 @@ if not errorlevel 1 (
 )
 echo Install Python 3 or open index.html using VS Code Live Server.
 pause
-
