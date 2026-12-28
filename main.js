@@ -27,3 +27,4 @@ $('#cart').onclick=()=>{renderCart();$('#cartDialog').showModal();};$('#clear').
 document.querySelectorAll('dialog').forEach(d=>{d.querySelector('.close').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close();});});
 cardsRestaurants.addEventListener('click',openGoods);$('#back').onclick=showRestaurants;$('.logo').onclick=e=>{e.preventDefault();showRestaurants();};$('#search').oninput=renderRestaurants;
 renderAuth();renderCart();getData('./db/partners.json').then(data=>{partners=data;renderRestaurants();}).catch(error=>{$('#status').textContent=error.message;});
+
